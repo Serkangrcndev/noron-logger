@@ -1,0 +1,5 @@
+/workspace/src/test/java/io/noron/collector/agent/AgentConfigTest.java
+/workspace/src/test/java/io/noron/collector/agent/AgentTokenStoreTest.java
+/workspace/src/test/java/io/noron/collector/agent/CollectorAgentTest.java
+/workspace/src/test/java/io/noron/collector/agent/HostMetricsCollectorTest.java
+/workspace/src/test/java/io/noron/collector/agent/WindowsActivityCollectorTest.java

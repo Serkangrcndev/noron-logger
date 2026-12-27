@@ -1,0 +1,51 @@
+name: noron
+
+services:
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: noron
+      POSTGRES_USER: noron
+      POSTGRES_PASSWORD: ${NORON_POSTGRES_PASSWORD:-${POSTGRES_PASSWORD:-noron_local}}
+    volumes:
+      - noron-postgres:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U noron -d noron"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    environment:
+      DB_URL: jdbc:postgresql://postgres:5432/noron
+      DB_USERNAME: noron
+      DB_PASSWORD: ${NORON_POSTGRES_PASSWORD:-${POSTGRES_PASSWORD:-noron_local}}
+      NORON_COLLECTOR_ENROLLMENT_TOKEN: ${NORON_COLLECTOR_ENROLLMENT_TOKEN:-${COLLECTOR_ENROLLMENT_TOKEN:-}}
+      NORON_WEBHOOK_ENCRYPTION_KEY: ${NORON_WEBHOOK_ENCRYPTION_KEY:-${NEXMON_WEBHOOK_ENCRYPTION_KEY:-}}
+      NORON_RETENTION_METRIC_DAYS: ${NORON_RETENTION_METRIC_DAYS:-${NEXMON_RETENTION_METRIC_DAYS:-90}}
+      NORON_RETENTION_LOG_DAYS: ${NORON_RETENTION_LOG_DAYS:-${NEXMON_RETENTION_LOG_DAYS:-180}}
+      NORON_RETENTION_SECURITY_EVENT_DAYS: ${NORON_RETENTION_SECURITY_EVENT_DAYS:-${NEXMON_RETENTION_SECURITY_EVENT_DAYS:-365}}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend.Dockerfile
+    ports:
+      - "127.0.0.1:5173:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+volumes:
+  noron-postgres:
+    name: noron-postgres

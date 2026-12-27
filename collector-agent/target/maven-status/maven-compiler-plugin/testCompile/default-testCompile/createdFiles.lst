@@ -1,0 +1,5 @@
+io/noron/collector/agent/CollectorAgentTest.class
+io/noron/collector/agent/AgentTokenStoreTest.class
+io/noron/collector/agent/HostMetricsCollectorTest.class
+io/noron/collector/agent/WindowsActivityCollectorTest.class
+io/noron/collector/agent/AgentConfigTest.class

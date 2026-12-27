@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="440" viewBox="0 0 1600 640" role="img" aria-labelledby="title description">
+  <title id="title">Nöron — Altyapı gözlemlenebilirlik platformu</title>
+  <desc id="description">Koyu arduvaz temalı Nöron tanıtım görseli ve temsili izleme paneli.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#17212b"/>
+      <stop offset="1" stop-color="#10171e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#1b2530"/>
+      <stop offset="1" stop-color="#18212a"/>
+    </linearGradient>
+    <linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#8ea8bf" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#8ea8bf" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#8ea8bf" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="640" fill="url(#background)"/>
+  <rect width="1600" height="640" fill="url(#grid)"/>
+  <circle cx="205" cy="298" r="290" fill="#8ea8bf" opacity=".035"/>
+  <circle cx="1515" cy="28" r="280" fill="#c4a873" opacity=".025"/>
+
+  <g transform="translate(92 86) scale(1.8)">
+    <path d="M20 3 34 8v10.2c0 8.2-5.3 14.3-14 18.8C11.3 32.5 6 26.4 6 18.2V8z" fill="#202b36" stroke="#a9bac8" stroke-linejoin="round" stroke-width="1.7"/>
+    <path d="M20 13.5v5.2m-5.4 2.8 3.2 1.8m7.6-1.8-3.2 1.8" fill="none" stroke="#a9bac8" stroke-linecap="round" stroke-width="1.8"/>
+    <circle cx="20" cy="11" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="12.5" cy="20" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="27.5" cy="20" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="20" cy="25" r="3.1" fill="#b28a43" stroke="#d8c49c" stroke-width="1.2"/>
+  </g>
+  <text x="184" y="139" fill="#e7ebef" font-family="Segoe UI, Arial, sans-serif" font-size="54" font-weight="650">Nöron</text>
+  <text x="188" y="174" fill="#9eabb7" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" letter-spacing="2.1">ALTYAPI GÖZLEMLENEBİLİRLİK PLATFORMU</text>
+
+  <text x="94" y="277" fill="#e6eaee" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="600">Altyapınız için</text>
+  <text x="94" y="326" fill="#e6eaee" font-family="Segoe UI, Arial, sans-serif" font-size="39" font-weight="600">tek bir görünüm.</text>
+  <text x="96" y="374" fill="#aab5bf" font-family="Segoe UI, Arial, sans-serif" font-size="17">Sunucu ölçümleri, günlükler ve operasyonel</text>
+  <text x="96" y="400" fill="#aab5bf" font-family="Segoe UI, Arial, sans-serif" font-size="17">alarmlar için güvenli ve merkezi çalışma alanı.</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="500">
+    <rect x="94" y="450" width="174" height="36" rx="18" fill="#202b36" stroke="#34414d"/>
+    <circle cx="114" cy="468" r="4" fill="#91aa96"/>
+    <text x="128" y="473" fill="#c8d0d7">Canlı telemetri</text>
+    <rect x="280" y="450" width="181" height="36" rx="18" fill="#202b36" stroke="#34414d"/>
+    <path d="M301 462v12m-5-6h10" stroke="#c4a873" stroke-linecap="round" stroke-width="1.5"/>
+    <text x="317" y="473" fill="#c8d0d7">Merkezi alarm yönetimi</text>
+    <rect x="94" y="498" width="148" height="36" rx="18" fill="#202b36" stroke="#34414d"/>
+    <path d="M112 513v-3a4 4 0 0 1 8 0v3m-10 0h12v8h-12z" fill="none" stroke="#9eb4c7" stroke-linejoin="round" stroke-width="1.4"/>
+    <text x="132" y="521" fill="#c8d0d7">MFA ile koruma</text>
+  </g>
+
+  <rect x="620" y="48" width="914" height="544" rx="18" fill="url(#panel)" stroke="#35424e" stroke-width="1.5"/>
+  <path d="M810 49v542" stroke="#303d49"/>
+  <rect x="621" y="49" width="188" height="542" rx="17" fill="#151e27"/>
+  <path d="M791 49h18v542h-18z" fill="#151e27"/>
+  <path d="M810 49v542" stroke="#303d49"/>
+
+  <g transform="translate(644 76) scale(.8)">
+    <path d="M20 3 34 8v10.2c0 8.2-5.3 14.3-14 18.8C11.3 32.5 6 26.4 6 18.2V8z" fill="#202b36" stroke="#a9bac8" stroke-linejoin="round" stroke-width="1.7"/>
+    <path d="M20 13.5v5.2m-5.4 2.8 3.2 1.8m7.6-1.8-3.2 1.8" fill="none" stroke="#a9bac8" stroke-linecap="round" stroke-width="1.8"/>
+    <circle cx="20" cy="11" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="12.5" cy="20" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="27.5" cy="20" r="2.5" fill="#202b36" stroke="#a9bac8" stroke-width="1.7"/>
+    <circle cx="20" cy="25" r="3.1" fill="#b28a43" stroke="#d8c49c" stroke-width="1.2"/>
+  </g>
+  <text x="683" y="101" fill="#e2e7ec" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="600">Nöron</text>
+  <text x="650" y="154" fill="#7f8c98" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.2">ÇALIŞMA ALANI</text>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <rect x="638" y="174" width="154" height="38" rx="7" fill="#293642"/>
+    <rect x="638" y="174" width="3" height="38" rx="1.5" fill="#92a9be"/>
+    <circle cx="657" cy="193" r="5" fill="none" stroke="#bdc9d3" stroke-width="1.4"/>
+    <path d="M654 193h6m-3-3v6" stroke="#bdc9d3" stroke-width="1.2"/>
+    <text x="673" y="198" fill="#e1e6eb">Genel bakış</text>
+    <g fill="#a2adb8">
+      <circle cx="657" cy="239" r="5" fill="none" stroke="#8594a1" stroke-width="1.4"/>
+      <text x="673" y="244">Sunucular</text>
+      <path d="M652 283h10m-5-5v10" stroke="#8594a1" stroke-width="1.5" stroke-linecap="round"/>
+      <text x="673" y="288">Uygulamalar</text>
+      <path d="M653 326h9m-9 4h7m-7 4h5" stroke="#8594a1" stroke-width="1.4" stroke-linecap="round"/>
+      <text x="673" y="333">Günlükler</text>
+      <path d="M657 365a6 6 0 1 0 0 12 6 6 0 0 0 0-12m0-3v3m0 12v3" fill="none" stroke="#8594a1" stroke-width="1.3"/>
+      <text x="673" y="376">Alarmlar</text>
+      <path d="M652 416h10v10h-10z" fill="none" stroke="#8594a1" stroke-width="1.3"/>
+      <text x="673" y="425">Güvenlik</text>
+    </g>
+  </g>
+
+  <path d="M638 526h154" stroke="#2d3944"/>
+  <circle cx="651" cy="552" r="4" fill="#91aa96"/>
+  <text x="663" y="556" fill="#b7c2cb" font-family="Segoe UI, Arial, sans-serif" font-size="11">Sistem durumu normal</text>
+
+  <text x="840" y="99" fill="#e5e9ed" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Altyapı özeti</text>
+  <text x="840" y="120" fill="#8794a0" font-family="Segoe UI, Arial, sans-serif" font-size="11">Ölçümler ve alarmlar tek ekranda</text>
+  <rect x="1386" y="78" width="119" height="30" rx="6" fill="#202b36" stroke="#34414d"/>
+  <text x="1404" y="97" fill="#c1cbd4" font-family="Segoe UI, Arial, sans-serif" font-size="11">Son 24 saat</text>
+
+  <rect x="840" y="145" width="207" height="105" rx="9" fill="#202b36" stroke="#34414d"/>
+  <rect x="1060" y="145" width="207" height="105" rx="9" fill="#202b36" stroke="#34414d"/>
+  <rect x="1280" y="145" width="225" height="105" rx="9" fill="#202b36" stroke="#34414d"/>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="858" y="171" fill="#aab5c0" font-size="12">CPU kullanımı</text>
+    <text x="858" y="211" fill="#e5e9ed" font-size="29" font-weight="600">42.8%</text>
+    <path d="M968 221l8-5 8 2 8-11 8 4 8-8 9 2 8-8 8 3" fill="none" stroke="#8ea8bf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <text x="1078" y="171" fill="#aab5c0" font-size="12">Bellek kullanımı</text>
+    <text x="1078" y="211" fill="#e5e9ed" font-size="29" font-weight="600">63.1%</text>
+    <path d="M1188 219l8-4 8 2 8-3 8-10 8 2 8-4 8 3 9-9 8 2" fill="none" stroke="#c4a873" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <text x="1298" y="171" fill="#aab5c0" font-size="12">Disk kullanımı</text>
+    <text x="1298" y="211" fill="#e5e9ed" font-size="29" font-weight="600">31.4%</text>
+    <path d="M1408 218l8-2 8-5 8 2 8-6 8 1 8-5 8 1 9-5 8 1" fill="none" stroke="#91aa96" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  </g>
+
+  <rect x="840" y="270" width="440" height="272" rx="9" fill="#1b2530" stroke="#34414d"/>
+  <text x="858" y="298" fill="#e1e6eb" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Kaynak kullanımı</text>
+  <text x="858" y="317" fill="#8794a0" font-family="Segoe UI, Arial, sans-serif" font-size="10">Zamana göre CPU ve bellek</text>
+  <g stroke="#34414d" stroke-width="1">
+    <path d="M872 350h386M872 390h386M872 430h386M872 470h386M872 510h386"/>
+  </g>
+  <path d="M872 474c24-10 34-15 54-12s29-27 53-19 31 16 54-1 35-2 54-18 28 16 53 5 31-23 55-12 30-7 63-28v121H872z" fill="url(#chartFill)"/>
+  <path d="M872 474c24-10 34-15 54-12s29-27 53-19 31 16 54-1 35-2 54-18 28 16 53 5 31-23 55-12 30-7 63-28" fill="none" stroke="#8ea8bf" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5"/>
+  <path d="M872 487c24-3 35-11 54-6s35-12 53-5 33-5 54-8 33 11 54-6 33-5 54-11 32 10 54 1 32-17 63-13" fill="none" stroke="#c4a873" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+  <g fill="#8c99a5" font-family="Segoe UI, Arial, sans-serif" font-size="9">
+    <text x="872" y="530">00:00</text>
+    <text x="995" y="530">06:00</text>
+    <text x="1118" y="530">12:00</text>
+    <text x="1230" y="530">18:00</text>
+  </g>
+  <circle cx="1152" cy="297" r="3.5" fill="#8ea8bf"/>
+  <text x="1162" y="301" fill="#aab5c0" font-family="Segoe UI, Arial, sans-serif" font-size="10">CPU</text>
+  <circle cx="1210" cy="297" r="3.5" fill="#c4a873"/>
+  <text x="1220" y="301" fill="#aab5c0" font-family="Segoe UI, Arial, sans-serif" font-size="10">Bellek</text>
+
+  <rect x="1295" y="270" width="210" height="272" rx="9" fill="#1b2530" stroke="#34414d"/>
+  <text x="1313" y="298" fill="#e1e6eb" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600">Alarm takibi</text>
+  <rect x="1313" y="315" width="54" height="21" rx="10.5" fill="#3a3326"/>
+  <text x="1324" y="329" fill="#d2bd91" font-family="Segoe UI, Arial, sans-serif" font-size="9" font-weight="600">2 UYARI</text>
+  <path d="M1313 351h174M1313 411h174M1313 471h174" stroke="#303c47"/>
+  <circle cx="1320" cy="370" r="4" fill="#c4a873"/>
+  <text x="1332" y="373" fill="#dce2e7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Bellek eşiği</text>
+  <text x="1332" y="390" fill="#929eaa" font-family="Segoe UI, Arial, sans-serif" font-size="9">Uygulama sunucusu</text>
+  <circle cx="1320" cy="430" r="4" fill="#8ea8bf"/>
+  <text x="1332" y="433" fill="#dce2e7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Gecikme artışı</text>
+  <text x="1332" y="450" fill="#929eaa" font-family="Segoe UI, Arial, sans-serif" font-size="9">API sunucusu</text>
+  <circle cx="1320" cy="490" r="4" fill="#91aa96"/>
+  <text x="1332" y="493" fill="#dce2e7" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="600">Sistem normal</text>
+  <text x="1332" y="510" fill="#929eaa" font-family="Segoe UI, Arial, sans-serif" font-size="9">Tüm servisler</text>
+  <text x="1192" y="572" fill="#778591" font-family="Segoe UI, Arial, sans-serif" font-size="10">Temsili arayüz · ölçüm değerleri örnektir</text>
+</svg>

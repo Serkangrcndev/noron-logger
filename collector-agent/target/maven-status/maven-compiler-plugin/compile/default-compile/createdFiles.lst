@@ -1,0 +1,11 @@
+io/noron/collector/agent/AgentProcess.class
+io/noron/collector/agent/AgentTokenStore.class
+io/noron/collector/agent/HostMetricsCollector.class
+io/noron/collector/agent/AgentLog.class
+io/noron/collector/agent/CollectorAgent.class
+io/noron/collector/agent/CollectorApiClient.class
+io/noron/collector/agent/AgentConfig.class
+io/noron/collector/agent/WindowsActivityCollector$FileState.class
+io/noron/collector/agent/HostMetrics.class
+io/noron/collector/agent/WindowsActivityCollector$ActivitySnapshot.class
+io/noron/collector/agent/WindowsActivityCollector.class

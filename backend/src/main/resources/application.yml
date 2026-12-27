@@ -1,0 +1,53 @@
+spring:
+  application:
+    name: noron-api
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/noron}
+    username: ${DB_USERNAME:noron}
+    password: ${DB_PASSWORD:noron_local}
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        jdbc:
+          time_zone: UTC
+  flyway:
+    enabled: true
+    locations: classpath:db/migration
+  jackson:
+    default-property-inclusion: non_null
+noron:
+  collector:
+    enrollment-token: ${NORON_COLLECTOR_ENROLLMENT_TOKEN:${COLLECTOR_ENROLLMENT_TOKEN:}}
+  webhook:
+    encryption-key: ${NORON_WEBHOOK_ENCRYPTION_KEY:${NEXMON_WEBHOOK_ENCRYPTION_KEY:}}
+  retention:
+    metric-days: ${NORON_RETENTION_METRIC_DAYS:${NEXMON_RETENTION_METRIC_DAYS:90}}
+    log-days: ${NORON_RETENTION_LOG_DAYS:${NEXMON_RETENTION_LOG_DAYS:180}}
+    security-event-days: ${NORON_RETENTION_SECURITY_EVENT_DAYS:${NEXMON_RETENTION_SECURITY_EVENT_DAYS:365}}
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
+server:
+  shutdown: graceful
+  servlet:
+    session:
+      timeout: 8h
+      tracking-modes: cookie
+      cookie:
+        http-only: true
+        same-site: lax
+        secure: ${SESSION_COOKIE_SECURE:false}
+springdoc:
+  swagger-ui:
+    path: /api/docs
+  api-docs:
+    path: /api/openapi
